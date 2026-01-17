@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Expense Tracker</h1>
+    <p class="subtitle">Track your expenses by category</p>
+
+    <!-- Form -->
+    <form id="expense-form">
+      <input type="number" id="amount" placeholder="Amount (₹)" required>
+      <select id="category" required>
+        <option value="">Select Category</option>
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Study</option>
+        <option>Misc</option>
+      </select>
+      <input type="text" id="note" placeholder="Note (optional)">
+      <div class="form-buttons">
+        <button type="submit">Add Expense</button>
+        <button type="button" id="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <p id="error"></p>
+
+    <!-- Category Cards Row -->
+    <div class="category-row">
+      <div class="category-card" id="Food-card">
+        <img src="food.jpg" alt="Food">
+        <h3>Food</h3>
+        <ul></ul>
+      </div>
+      <div class="category-card" id="Travel-card">
+        <img src="travel.png" alt="Travel">
+        <h3>Travel</h3>
+        <ul></ul>
+      </div>
+      <div class="category-card" id="Study-card">
+        <img src="study.jpg" alt="Study">
+        <h3>Study</h3>
+        <ul></ul>
+      </div>
+      <div class="category-card" id="Misc-card">
+        <img src="https://img.icons8.com/emoji/80/000000/shopping-bags.png" alt="Misc">
+        <h3>Misc</h3>
+        <ul></ul>
+      </div>
+    </div>
+
+    <!-- Total -->
+    <div class="total-box">
+      Total: ₹<span id="total">0</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

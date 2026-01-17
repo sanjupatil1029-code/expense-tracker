@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ecf0f4;
+}
+
+.container {
+  width: 1050px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #ecdbdb;
+  border-radius: 8px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Form */
+form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+form input, form select {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid #cfd6dd;
+  flex: 1;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.form-buttons button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.form-buttons button[type="submit"] {
+  background: linear-gradient(90deg, #3b6cff, #2f58cc);
+  color: #fff;
+}
+
+.form-buttons button#reset-btn {
+  background-color: #aaa;
+  color: #fff;
+}
+
+/* Error */
+#error {
+  color: #c0392b;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Category Row */
+.category-row {
+  display: flex;
+  gap: 24px; /* gap between cards */
+  justify-content: space-between;
+}
+
+/* Category Card */
+.category-card {
+  background: #f9f4f4;
+  width: 250px;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+/* Category Image */
+.category-card img {
+  width: 180px;   /* bigger image */
+  height: 180px;  /* bigger image */
+  margin-bottom: 12px;
+  border-radius: 12px;
+  object-fit: cover;
+  background: #f0f0f0; /* subtle highlight */
+  padding: 8px;
+}
+
+/* Category Title */
+.category-card h3 {
+  margin: 8px 0 12px;
+  font-size: 16px;
+  color: #222;
+}
+
+/* Expense List inside card */
+.category-card ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.category-card li {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  background: #f7f7f7;
+  padding: 6px 8px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.category-card li button {
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  padding: 2px 6px;
+  font-size: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.category-card li button:hover {
+  background: #c0392b;
+}
+
+/* Total */
+.total-box {
+  margin-top: 20px;
+  font-weight: bold;
+  text-align: center;
+  font-size: 16px;
+}
+/* Main Heading */
+.container h1 {
+  text-align: center;
+  font-size: 28px;              /* bigger, eye-catching */
+  font-weight: 800;             /* very bold */
+  color: #3b6cff;               /* nice blue accent */
+  letter-spacing: 1px;          /* subtle spacing */
+  text-transform: uppercase;    /* all caps */
+  text-shadow: 1px 2px 4px rgba(0,0,0,0.15); /* subtle depth */
+  margin-bottom: 4px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
